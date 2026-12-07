@@ -22,8 +22,8 @@ Automated End-to-End (E2E) test suite built with **Playwright** and **TypeScript
 1. Clone this repository:
 
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
-   cd <YOUR_REPO_FOLDER_NAME>
+   git clone https://github.com/NakarinQA/7solutions-qa-assignment.git
+   cd 7solutions-qa-assignment
    ```
 
 2. Install dependencies:
